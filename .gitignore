@@ -1,0 +1,15 @@
+.venv/
+env/
+.env
+
+# Python compilation files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Editor/IDE
+.vscode/
+.idea/
+
+# Local agents configuration
+.agents/
